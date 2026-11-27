@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-label="Kąt bezpieczeństwa 180 stopni">
+  <rect width="360" height="240" fill="#0b1220" rx="12"/>
+  <!-- Safe forward 180 zone -->
+  <path d="M 30,155 A 150,120 0 0 1 330,155 Z" fill="rgba(52,211,153,0.16)" stroke="#34d399" stroke-width="2"/>
+  <!-- Unsafe rear zone -->
+  <rect x="30" y="155" width="300" height="65" fill="rgba(248,113,113,0.14)"/>
+  <!-- 180 line -->
+  <line x1="20" y1="155" x2="340" y2="155" stroke="#f59e0b" stroke-width="3" stroke-dasharray="8,5"/>
+  <!-- Shooter marker -->
+  <circle cx="180" cy="155" r="9" fill="#f59e0b"/>
+  <!-- Backstop label -->
+  <rect x="70" y="16" width="220" height="24" rx="6" fill="#1e293b" stroke="#334155"/>
+  <text x="180" y="32" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">KULOCHWYT GŁÓWNY (KIERUNEK BEZPIECZNY)</text>
+  <text x="180" y="102" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="800" fill="#34d399">DOZWOLONY SEKTOR 180°</text>
+  <text x="180" y="192" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" fill="#f87171">PRZEKROCZENIE LINII 180° = NATYCHMIASTOWE DQ</text>
+</svg>

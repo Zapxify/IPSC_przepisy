@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" role="img" aria-label="Tarcza IPSC Mini">
+  <rect width="360" height="320" fill="#0b1220" rx="12"/>
+  <polygon points="140,36 220,36 266,84 266,220 220,272 140,272 94,220 94,84"
+           fill="#b4834e" stroke="#f8fafc" stroke-width="2.5"/>
+  <polygon points="150,70 210,70 238,100 238,208 210,244 150,244 122,208 122,100"
+           fill="none" stroke="#1e293b" stroke-width="2" stroke-dasharray="5,4"/>
+  <rect x="150" y="102" width="60" height="110" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="180" y="162" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="800" fill="#0f172a">A</text>
+  <text x="180" y="180" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0f172a">100 × 187 mm</text>
+  <text x="180" y="92" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="800" fill="#1e293b">C</text>
+  <text x="180" y="58" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="800" fill="#1e293b">D</text>
+  <text x="180" y="302" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#f59e0b">IPSC Mini (2/3): 300 × 380 mm</text>
+</svg>

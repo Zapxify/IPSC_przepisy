@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Przepisy IPSC Offline</string>
+
+    <!-- Floating island navigation -->
+    <string name="nav_rules">Przepisy</string>
+    <string name="nav_pdfs">Regulaminy PDF</string>
+    <string name="nav_settings">Ustawienia</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_web_container">Przeglądarka przepisów IPSC w trybie offline</string>
+    <string name="cd_close_pdf">Zamknij czytnik PDF i wróć do przepisów</string>
+    <string name="cd_jump_to_page">Skocz do wybranego numeru strony</string>
+    <string name="cd_reset_zoom">Przywróć domyślne powiększenie</string>
+
+    <!-- PDF Library -->
+    <string name="pdf_library_title">Regulaminy PDF</string>
+    <string name="pdf_library_subtitle">Dokumenty wbudowane 100% offline • wbudowany czytnik</string>
+    <string name="pdf_filter_all">Wszystkie</string>
+    <string name="pdf_filter_pl">Polski (PL)</string>
+    <string name="pdf_filter_en">English (EN)</string>
+    <string name="pdf_library_empty">Brak plików PDF w katalogu assets/pdf/.</string>
+    <string name="pdf_open_hint">Otwórz</string>
+
+    <!-- Built-in PDF Viewer -->
+    <string name="pdf_page_counter">Strona %1$d / %2$d</string>
+    <string name="pdf_loading_document">Otwieranie dokumentu PDF…</string>
+    <string name="pdf_error_open">Nie udało się otworzyć pliku pdf/%1$s</string>
+    <string name="pdf_jump_dialog_title">Przejdź do strony</string>
+    <string name="pdf_jump_dialog_label">Numer strony (1 – %1$d)</string>
+    <string name="pdf_jump_dialog_confirm">Przejdź</string>
+    <string name="pdf_jump_dialog_cancel">Anuluj</string>
+    <string name="pdf_jump_first">Str. 1</string>
+    <string name="pdf_jump_last">Ostatnia</string>
+    <string name="pdf_page_content_desc">Strona %1$d z %2$d dokumentu %3$s</string>
+    <string name="toast_missing_local_pdf">Brak pliku pdf/%1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_subtitle">Konfiguracja wyświetlania na strzelnicy i pamięci offline</string>
+    <string name="settings_section_display">Wygląd i czytelność</string>
+    <string name="settings_light_mode_title">Tryb jasny (czytelny w słońcu)</string>
+    <string name="settings_light_mode_desc">Przełącza interfejs i wstrzykuje jasny arkusz CSS (#f8fafc / #0f172a) do przepisów</string>
+    <string name="settings_keep_screen_on_title">Nie wygaszaj ekranu na strzelnicy</string>
+    <string name="settings_keep_screen_on_desc">Utrzymuje podświetlenie ekranu (FLAG_KEEP_SCREEN_ON) podczas sędziowania</string>
+    <string name="settings_text_zoom_title">Skalowanie tekstu przepisów</string>
+    <string name="settings_text_zoom_desc">Powiększenie czcionki w widoku WebView (80% – 150%)</string>
+    <string name="settings_text_zoom_reset">Resetuj (100%)</string>
+    <string name="settings_section_storage">Pamięć offline</string>
+    <string name="settings_storage_total">Łączny rozmiar danych offline</string>
+    <string name="settings_storage_pdfs">Regulaminy PDF (%1$d plików)</string>
+    <string name="settings_storage_web">Mapa przepisów i załączniki (assets)</string>
+    <string name="settings_storage_cache">Pamięć podręczna czytnika PDF</string>
+    <string name="settings_clear_cache">Wyczyść pamięć podręczną PDF</string>
+    <string name="settings_cache_cleared">Wyczyszczono pamięć podręczną czytnika PDF</string>
+    <string name="settings_offline_badge">100% offline • brak połączeń wychodzących</string>
+
+    <!-- Feedback messages -->
+    <string name="msg_external_blocked">Tryb offline: zablokowano zewnętrzne połączenie</string>
+    <string name="loading_rules">Wczytywanie przepisów offline…</string>
+</resources>

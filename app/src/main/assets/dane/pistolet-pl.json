@@ -1,0 +1,106 @@
+{
+  "discipline": "Pistolet IPSC",
+  "version": "Wydanie offline",
+  "sections": [
+    {
+      "id": "pistolet-pl-s5-4",
+      "number": "5.4",
+      "title": "Ochrona oczu i słuchu",
+      "severity": "normal",
+      "summary": "Wszystkie osoby przebywające na terenie strzelnicy są zobowiązane do stosowania ochrony wzroku i słuchu podczas trwania strzelań.",
+      "points": [
+        {
+          "code": "5.4.1",
+          "text": "Każdy zawodnik i obserwator przebywający na strzelnicy musi nosić okulary ochronne oraz ochronniki słuchu."
+        },
+        {
+          "code": "5.4.3",
+          "text": "Jeśli Sędzia Torowy (RO) zauważy, że zawodnik zgubił lub zsunął ochronę oczu/słuchu podczas przebiegu, natychmiast przerywa przebieg komendą STOP i zarządza powtórzenie toru (reshoot)."
+        },
+        {
+          "code": "5.4.4",
+          "text": "Zawodnik, który sam zorientuje się w braku ochrony, może przerwać przebieg, skierować broń w bezpiecznym kierunku i zgłosić problem sędziemu."
+        }
+      ]
+    },
+    {
+      "id": "pistolet-pl-s8-3",
+      "number": "8.3",
+      "title": "Komendy strzeleckie na torze",
+      "severity": "normal",
+      "summary": "Standaryzowane komendy wydawane przez Sędziego Torowego (RO) w trakcie procedury startowej i rozładowania.",
+      "points": [
+        {
+          "code": "8.3.1",
+          "text": "„Load And Make Ready” (Ładuj i przygotuj) – zawodnik może wyjąć broń, załadować i przyjąć pozycję startową."
+        },
+        {
+          "code": "8.3.2",
+          "text": "„Are You Ready?” (Czy jesteś gotów?) – brak reakcji negatywnej oznacza gotowość do sygnału startowego."
+        },
+        {
+          "code": "8.3.3",
+          "text": "„Standby” (Uwaga) – w ciągu 1 do 4 sekund następuje sygnał timera."
+        },
+        {
+          "code": "8.3.6",
+          "text": "„If You Are Finished, Unload And Show Clear” – rozładowanie broni i okazanie pustej komory oraz gniazda magazynka."
+        },
+        {
+          "code": "8.3.7",
+          "text": "„If Clear, Hammer Down, Holster” – strzał kontrolny w bezpiecznym kierunku i schowanie broni do kabury, po czym pada komenda „Range Is Clear”."
+        }
+      ]
+    },
+    {
+      "id": "pistolet-pl-s9-4",
+      "number": "9.4",
+      "title": "Wartości punktowe i kary (Comstock)",
+      "severity": "normal",
+      "summary": "Podstawowe zasady zliczania trafień w strefy A / C / D oraz naliczania kar za nietrafienia i tarcze No-Shoot.",
+      "points": [
+        {
+          "code": "9.4.1",
+          "text": "Strefy punktowe: A = 5 pkt (Major/Minor), C = 4 pkt (Major) / 3 pkt (Minor), D = 2 pkt (Major) / 1 pkt (Minor)."
+        },
+        {
+          "code": "9.4.3",
+          "text": "Trafienie tarczy kary (No-Shoot): -10 pkt za każde punktowane trafienie (maksymalnie dwa trafienia na jedną tarczę No-Shoot)."
+        },
+        {
+          "code": "9.4.4",
+          "text": "Brak wymaganego trafienia (Miss): -10 pkt za każdy brakujący strzał (z wyjątkiem tarcz znikających)."
+        }
+      ]
+    },
+    {
+      "id": "pistolet-pl-s10-5",
+      "number": "10.5",
+      "title": "Dyskwalifikacja (DQ) – niebezpieczne obchodzenie się z bronią",
+      "severity": "dq",
+      "summary": "Katalog najczęstszych naruszeń bezpieczeństwa skutkujących natychmiastową dyskwalifikacją z zawodów.",
+      "points": [
+        {
+          "code": "10.5.1",
+          "text": "Manipulowanie bronią w dowolnym miejscu poza Strefą Bezpieczeństwa lub bez bezpośredniego nadzoru i komendy Sędziego Torowego."
+        },
+        {
+          "code": "10.5.2",
+          "text": "Skierowanie wylotu lufy poza dozwolony kierunek bezpieczny (przekroczenie kąta 180° względem kulochwytu głównego)."
+        },
+        {
+          "code": "10.5.3",
+          "text": "Upuszczenie broni (załadowanej lub rozładowanej) w trakcie przebiegu na torze."
+        },
+        {
+          "code": "10.5.9",
+          "text": "Brak zdjęcia palca ze spustu podczas przemieszczania się (więcej niż jeden krok), przeładowania lub usuwania zacięcia."
+        },
+        {
+          "code": "10.5.12",
+          "text": "Posiadanie lub dotykanie amunicji (w tym zbijaków) w Strefie Bezpieczeństwa."
+        }
+      ]
+    }
+  ]
+}

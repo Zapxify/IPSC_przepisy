@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Przepisy IPSC Offline</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar" id="top">
+    <div class="topbar-row">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">IPSC</span>
+        <div>
+          <h1>Przepisy IPSC Offline</h1>
+          <p class="subtitle">100% lokalnie • WebViewAssetLoader</p>
+        </div>
+      </div>
+      <span class="offline-pill" id="offlineStatus" title="Brak połączeń zewnętrznych">OFFLINE</span>
+    </div>
+
+    <div class="search-wrap">
+      <input
+        id="searchInput"
+        type="search"
+        placeholder="Szukaj numeru lub hasła (np. 5.4, 10.5, DQ, komendy)..."
+        autocomplete="off"
+        aria-label="Szukaj w przepisach IPSC"
+      />
+      <button id="clearSearchBtn" class="clear-btn" type="button" hidden aria-label="Wyczyść wyszukiwanie">✕</button>
+    </div>
+
+    <nav class="tabs" aria-label="Dyscypliny i załączniki">
+      <button class="tab active" data-tab="pistolet-pl" type="button">Pistolet</button>
+      <button class="tab" data-tab="karabin-pl" type="button">Karabin</button>
+      <button class="tab" data-tab="strzelba-pl" type="button">Strzelba</button>
+      <button class="tab" data-tab="zalaczniki" type="button">Załączniki</button>
+    </nav>
+  </header>
+
+  <main class="content">
+    <section class="quick-bar" aria-label="Szybkie skróty sędziowskie">
+      <a class="chip" href="#pistolet-pl-s5-4">§ 5.4 Ochrona oczu i słuchu</a>
+      <a class="chip" href="#pistolet-pl-s8-3">§ 8.3 Komendy na torze</a>
+      <a class="chip chip-danger" href="#pistolet-pl-s10-5">§ 10.5 Dyskwalifikacja (DQ)</a>
+      <a class="chip" href="#zal-tarcze">Tarcze IPSC (powiększ)</a>
+    </section>
+
+    <div id="statusBanner" class="status-banner" role="status" aria-live="polite" hidden></div>
+
+    <section id="rulesContainer" class="rules-list" aria-live="polite"></section>
+
+    <section id="appendixContainer" class="appendix-grid" hidden>
+      <article class="card diagram-card" id="zal-tarcze">
+        <div class="card-head">
+          <span class="rule-num">ZAŁ. B2</span>
+          <h2>Tarcza IPSC Classic (wymiary metryczne)</h2>
+        </div>
+        <p class="card-note">Użyj gestu rozsuwania palców (pinch-to-zoom), aby powiększyć wymiary stref A / C / D.</p>
+        <div class="diagram-frame">
+          <img src="zal/tarcza-ipsc-classic.svg" alt="Schemat tarczy IPSC Classic z wymiarami stref A, C i D" />
+        </div>
+      </article>
+
+      <article class="card diagram-card" id="zal-mini">
+        <div class="card-head">
+          <span class="rule-num">ZAŁ. B3</span>
+          <h2>Tarcza IPSC Mini (skala 2/3)</h2>
+        </div>
+        <div class="diagram-frame">
+          <img src="zal/tarcza-ipsc-mini.svg" alt="Schemat tarczy IPSC Mini" />
+        </div>
+      </article>
+
+      <article class="card diagram-card" id="zal-180">
+        <div class="card-head">
+          <span class="rule-num">§ 10.5.2</span>
+          <h2>Kąt bezpieczeństwa 180° i Strefa Bezpieczeństwa</h2>
+        </div>
+        <div class="diagram-frame">
+          <img src="zal/strefa-bezpieczenstwa.svg" alt="Schemat kąta bezpieczeństwa 180 stopni na torze IPSC" />
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <span class="rule-num">PDF / OFFLINE</span>
+          <h2>Regulaminy PDF offline (assets/pdf/)</h2>
+        </div>
+        <p class="card-note">
+          Kliknięcie linku <strong>.pdf</strong> (także z kotwicą <code>#page=X</code>) otwiera lokalny plik z <code>assets/pdf/</code> w natywnym czytniku PDF przez <code>FileProvider</code>:
+        </p>
+        <div class="link-actions">
+          <a class="btn-outline" href="pdf/pistolet-pl.pdf#page=7" target="_blank" rel="noopener">Pistolet PL PDF – strona 7</a>
+          <a class="btn-outline" href="pdf/karabin-pl.pdf#page=12" target="_blank" rel="noopener">Karabin PL PDF – strona 12</a>
+          <a class="btn-outline" href="pdf/strzelba-pl.pdf#page=19" target="_blank" rel="noopener">Strzelba PL PDF – strona 19</a>
+          <a class="btn-muted" href="https://example.com/external-blocked-test">Test blokady linku zewnętrznego</a>
+        </div>
+      </article>
+    </section>
+
+    <footer class="footer-note">
+      <p>Podmień pliki w <code>app/src/main/assets/</code> (<code>index.html</code>, <code>dane/*.json</code>, <code>zal/*</code>), aby wgrać pełny zestaw przepisów.</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

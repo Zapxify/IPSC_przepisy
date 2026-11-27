@@ -1,0 +1,6 @@
+{
+  "name": "Przepisy IPSC Offline",
+  "description": "Lekki, w 100% offline kontener Android WebView z WebViewAssetLoader dla lokalnych przepisów IPSC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

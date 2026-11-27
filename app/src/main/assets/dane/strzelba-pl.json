@@ -1,0 +1,40 @@
+{
+  "discipline": "Strzelba IPSC",
+  "version": "Wydanie offline",
+  "sections": [
+    {
+      "id": "strzelba-pl-s4-3",
+      "number": "4.3",
+      "title": "Cele metalowe, rzutki i amunicja",
+      "severity": "normal",
+      "summary": "Zasady punktacji celów z blachy, rzutków oraz minimalnych odległości bezpieczeństwa dla śrutu i breneki.",
+      "points": [
+        {
+          "code": "4.3.1",
+          "text": "Cele metalowe (Poppery i talerze) muszą się przewrócić, aby zostały zaliczone (5 pkt)."
+        },
+        {
+          "code": "4.3.2",
+          "text": "Minimalny bezpieczny dystans do celów metalowych: 5 m dla śrutu (birdshot), 40 m dla pocisku kulowego (slug)."
+        },
+        {
+          "code": "4.3.4",
+          "text": "Rzutek musi zostać rozbity lub mieć wyraźnie widoczny ubytek, aby został zaliczony jako trafienie."
+        }
+      ]
+    },
+    {
+      "id": "strzelba-pl-s5-2",
+      "number": "5.2",
+      "title": "Flaga bezpieczeństwa w strzelbie",
+      "severity": "normal",
+      "summary": "Każda strzelba poza aktywnym przebiegiem musi posiadać wyraźnie widoczną flagę bezpieczeństwa w otwartej komorze.",
+      "points": [
+        {
+          "code": "5.2.1",
+          "text": "Strzelby przenoszone na terenie strzelnicy muszą być rozładowane, z otwartym zamkiem i włożoną flagą bezpieczeństwa."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "discipline": "Karabin IPSC",
+  "version": "Wydanie offline",
+  "sections": [
+    {
+      "id": "karabin-pl-s5-2",
+      "number": "5.2",
+      "title": "Przenoszenie karabinu i flaga bezpieczeństwa",
+      "severity": "normal",
+      "summary": "Zasady bezpiecznego przemieszczania się z bronią długą między torami na terenie strzelnicy.",
+      "points": [
+        {
+          "code": "5.2.1",
+          "text": "Poza torem karabin musi być rozładowany, bez podpiętego magazynka, z umieszczoną w komorze nabojowej jaskrawą flagą bezpieczeństwa (Chamber Safety Flag)."
+        },
+        {
+          "code": "5.2.2",
+          "text": "Broń przenosi się w pokrowcu, na stojaku lub w pozycji pionowej (lufą w górę albo w dół) za wyraźną zgodą Kierownika Zawodów (RM)."
+        }
+      ]
+    },
+    {
+      "id": "karabin-pl-s9-4",
+      "number": "9.4",
+      "title": "Punktacja tarcz karabinowych",
+      "severity": "normal",
+      "summary": "Wartości stref oraz zasady dla celów reaktywnych na dystansach średnich i dalekich.",
+      "points": [
+        {
+          "code": "9.4.1",
+          "text": "Podobnie jak w pistolecie: A = 5 pkt, C = 4/3 pkt (Major/Minor), D = 2/1 pkt (Major/Minor)."
+        },
+        {
+          "code": "9.4.5",
+          "text": "Błąd proceduralny (Procedural): -10 pkt za każde naruszenie opisu toru lub linii błędu (fault line)."
+        }
+      ]
+    },
+    {
+      "id": "karabin-pl-s10-5",
+      "number": "10.5",
+      "title": "Bezpieczeństwo – dyskwalifikacja w karabinie",
+      "severity": "dq",
+      "summary": "Szczególne zasady kontroli lufy i bezpiecznika przy broni długiej.",
+      "points": [
+        {
+          "code": "10.5.2",
+          "text": "Każde przekroczenie linii 180° wylotem lufy (w tym podczas zmiany stanowiska na biegu w tył) skutkuje natychmiastowym DQ."
+        },
+        {
+          "code": "10.5.19",
+          "text": "Usunięcie flagi bezpieczeństwa bez polecenia Sędziego Torowego lub poza Strefą Bezpieczeństwa."
+        }
+      ]
+    }
+  ]
+}
